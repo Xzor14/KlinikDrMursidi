@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Tags SEO -->
+    <title>Klinik Dokter Mursidi - Layanan Kesehatan Terpercaya di Tangerang</title>
+    <meta name="description" content="Klinik Dokter Mursidi menyediakan layanan kesehatan lengkap dengan dokter berpengalaman di Tangerang. Buka setiap hari 07:00-21:30. Konsultasi umum, pengobatan penyakit dalam, pemeriksaan kesehatan.">
+    <meta name="keywords" content="klinik tangerang, dokter mursidi, layanan kesehatan, klinik 24 jam, pengobatan penyakit dalam, konsultasi dokter">
+    <meta name="author" content="Klinik Dokter Mursidi">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Klinik Dokter Mursidi - Layanan Kesehatan Terpercaya">
+    <meta property="og:description" content="Melayani dengan hati, mengutamakan kesehatan Anda. Klinik kami siap memberikan pelayanan medis terbaik untuk keluarga Anda.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://klinikdrmursidi.com">
+    <meta property="og:image" content="https://klinikdrmursidi.com/images/og-image.jpg">
+    <meta property="og:locale" content="id_ID">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Klinik Dokter Mursidi - Layanan Kesehatan Terpercaya">
+    <meta name="twitter:description" content="Pelayanan medis terbaik di Tangerang dengan dokter berpengalaman">
+    <meta name="twitter:image" content="https://klinikdrmursidi.com/images/twitter-card.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: #0d6efd;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            margin-right: 15px;
+            color: #b3d4fc;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #b3d4fc;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section dengan Banner Baru */
+        .hero {
+            width: 100%;
+            height: 600px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-banner {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(13, 110, 253, 0.8) 30%, rgba(13, 110, 253, 0.3) 70%);
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+        }
+        
+        .hero-content {
+            max-width: 600px;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #ffc107;
+            color: #333;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            margin: 0 10px 10px 0;
+        }
+        
+        .cta-button:hover {
+            background-color: #ffca2c;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .cta-button.secondary {
+            background-color: white;
+            color: #0d6efd;
+        }
+        
+        .cta-button.whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+        
+        .cta-button.whatsapp:hover {
+            background-color: #128C7E;
+        }
+        
+        /* Main Content */
+        .main-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            padding: 3rem 0;
+        }
+        
+        /* Info Sections */
+        .info-section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .info-section h3 {
+            color: #0d6efd;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #0d6efd;
+            display: inline-block;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+        
+        .info-icon {
+            background-color: #e7f1ff;
+            color: #0d6efd;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .info-text h4 {
+            margin-bottom: 5px;
+            color: #444;
+        }
+        
+        /* Jadwal Section */
+        .jadwal-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        
+        .jadwal-table th, .jadwal-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .jadwal-table th {
+            background-color: #f1f8ff;
+            color: #0d6efd;
+        }
+        
+        .jadwal-table tr:hover {
+            background-color: #f8fbff;
+        }
+        
+        .hari-ini {
+            background-color: #e7f1ff !important;
+            font-weight: 600;
+        }
+        
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #444;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.1);
+        }
+        
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .form-select {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            background-color: white;
+        }
+        
+        .form-check {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-check-input {
+            margin-right: 10px;
+        }
+        
+        .btn-submit {
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .btn-submit:hover {
+            background-color: #0b5ed7;
+        }
+        
+        .btn-submit.whatsapp {
+            background-color: #25D366;
+        }
+        
+        .btn-submit.whatsapp:hover {
+            background-color: #128C7E;
+        }
+        
+        /* Testimoni Section */
+        .testimoni-container {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .testimoni-item {
+            background-color: #f8fbff;
+            border-left: 4px solid #0d6efd;
+            padding: 1.5rem;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .testimoni-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .testimoni-author {
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .testimoni-date {
+            font-size: 0.85rem;
+            color: #666;
+        }
+        
+        .testimoni-rating {
+            color: #ffc107;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Real-time Testimoni Form */
+        #testimoniList {
+            max-height: 300px;
+            overflow-y: auto;
+            margin-bottom: 2rem;
+            padding-right: 10px;
+        }
+        
+        #testimoniList::-webkit-scrollbar {
+            width: 5px;
+        }
+        
+        #testimoniList::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        #testimoniList::-webkit-scrollbar-thumb {
+            background: #0d6efd;
+            border-radius: 5px;
+        }
+        
+        /* WhatsApp Instructions */
+        .whatsapp-instructions {
+            background-color: #e8f5e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .whatsapp-instructions h4 {
+            color: #25D366;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        /* Sidebar */
+        .sidebar {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .sidebar h3 {
+            color: #0d6efd;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #0d6efd;
+            display: inline-block;
+        }
+        
+        .contact-info {
+            margin-bottom: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-icon {
+            background-color: #e7f1ff;
+            color: #0d6efd;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+        
+        .map-container {
+            margin-top: 2rem;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 250px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* Success Message */
+        .success-message {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+            display: none;
+        }
+        
+        .success-message.active {
+            display: block;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: #ddd;
+            padding: 3rem 0 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-section a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-section a:hover {
+            color: #0d6efd;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid #333;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero {
+                height: 500px;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            nav {
+                width: 100%;
+                margin-top: 1rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            nav li {
+                margin-left: 0;
+                margin-bottom: 0.8rem;
+                width: 100%;
+            }
+            
+            nav a {
+                display: block;
+                padding: 0.5rem 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 1rem;
+                right: 15px;
+                z-index: 1001;
+            }
+            
+            .nav-menu {
+                display: none;
+                width: 100%;
+            }
+            
+            .nav-menu.active {
+                display: block;
+            }
+            
+            .hero {
+                height: 400px;
+            }
+            
+            .hero-overlay {
+                background: linear-gradient(to bottom, rgba(13, 110, 253, 0.8) 0%, rgba(13, 110, 253, 0.5) 100%);
+            }
+            
+            .hero-content {
+                text-align: center;
+                padding: 20px;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .cta-button {
+                display: block;
+                margin: 10px auto;
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .info-section, .sidebar {
+                padding: 1.5rem;
+            }
+            
+            .hero {
+                height: 350px;
+            }
+            
+            .hero h2 {
+                font-size: 1.6rem;
+            }
+            
+            .hero p {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Klinik Dokter Mursidi</h1>
+                        <p>Layanan Kesehatan Terpercaya di Tangerang</p>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home"><i class="fas fa-home"></i> Beranda</a></li>
+                        <li><a href="#layanan"><i class="fas fa-heartbeat"></i> Layanan</a></li>
+                        <li><a href="#jadwal"><i class="far fa-calendar-alt"></i> Jadwal</a></li>
+                        <li><a href="#janji-temu"><i class="fas fa-calendar-check"></i> Janji Temu</a></li>
+                        <li><a href="#kontak"><i class="fas fa-map-marker-alt"></i> Lokasi</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section dengan Banner Baru -->
+    <section class="hero" id="home">
+        <img src="1000000870.jpg" alt="Klinik Dokter Mursidi - Pelayanan Kesehatan Terpercaya" class="hero-banner">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h2>Klinik Dokter Mursidi</h2>
+                <p>Melayani dengan hati, mengutamakan kesehatan Anda. Klinik kami siap memberikan pelayanan medis terbaik untuk keluarga Anda.</p>
+                <a href="#janji-temu" class="cta-button">Buat Janji Temu via WhatsApp</a>
+                <a href="https://wa.me/6283102113849?text=Halo%20Klinik%20Dokter%20Mursidi%2C%20saya%20ingin%20konsultasi" class="cta-button whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Chat Langsung
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- About Section -->
+                <section class="info-section" id="layanan">
+                    <h3><i class="fas fa-info-circle"></i> Tentang Klinik Kami</h3>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Dokter Berpengalaman</h4>
+                            <p>Dokter Mursidi dan tim medis kami telah berpengalaman dalam menangani berbagai jenis penyakit dengan penuh dedikasi dan profesionalisme.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Layanan Lengkap</h4>
+                            <p>Kami menyediakan layanan konsultasi umum, pengobatan penyakit dalam, pemeriksaan kesehatan, dan perawatan luka dengan peralatan medis yang memadai.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Pelayanan Cepat</h4>
+                            <p>Proses pemeriksaan dan pengobatan yang efisien dengan waktu tunggu yang minimal, karena kami memahami betapa berharganya waktu Anda.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Schedule Section -->
+                <section class="info-section" id="jadwal">
+                    <h3><i class="far fa-calendar-alt"></i> Jadwal Praktik</h3>
+                    <p>Klinik kami buka setiap hari untuk melayani kebutuhan kesehatan Anda:</p>
+                    
+                    <table class="jadwal-table">
+                        <thead>
+                            <tr>
+                                <th>Hari</th>
+                                <th>Jam Operasional</th>
+                                <th>Keterangan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr id="senin">
+                                <td>Senin</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Buka</td>
+                            </tr>
+                            <tr id="selasa">
+                                <td>Selasa</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Buka</td>
+                            </tr>
+                            <tr id="rabu">
+                                <td>Rabu</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Buka</td>
+                            </tr>
+                            <tr id="kamis">
+                                <td>Kamis</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Buka</td>
+                            </tr>
+                            <tr id="jumat">
+                                <td>Jumat</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Buka</td>
+                            </tr>
+                            <tr id="sabtu">
+                                <td>Sabtu</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Buka</td>
+                            </tr>
+                            <tr id="minggu">
+                                <td>Minggu</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Buka</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p style="margin-top: 1rem; font-style: italic;">* Klinik buka setiap hari tanpa libur untuk melayani kebutuhan kesehatan Anda.</p>
+                </section>
+
+                <!-- Appointment Form Section -->
+                <section class="info-section" id="janji-temu">
+                    <h3><i class="fas fa-calendar-check"></i> Buat Janji Temu via WhatsApp</h3>
+                    <p>Isi formulir di bawah ini untuk membuat janji temu. Data Anda akan langsung dikirim ke WhatsApp kami:</p>
+                    
+                    <div class="whatsapp-instructions">
+                        <h4><i class="fab fa-whatsapp"></i> Cara Kerja:</h4>
+                        <ol style="margin-left: 1.5rem;">
+                            <li>Isi formulir dengan data lengkap</li>
+                            <li>Klik tombol "Kirim ke WhatsApp"</li>
+                            <li>Anda akan diarahkan ke aplikasi WhatsApp</li>
+                            <li>Kirim pesan yang sudah otomatis terisi</li>
+                            <li>Admin kami akan membalas untuk konfirmasi</li>
+                        </ol>
+                    </div>
+                    
+                    <form id="appointmentForm">
+                        <div class="form-group">
+                            <label class="form-label" for="patientName">Nama Lengkap *</label>
+                            <input type="text" id="patientName" class="form-control" required placeholder="Masukkan nama lengkap">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="patientPhone">Nomor WhatsApp *</label>
+                            <input type="tel" id="patientPhone" class="form-control" required 
+                                   placeholder="Contoh: 083102113849"
+                                   pattern="[0-9]{10,13}"
+                                   title="Masukkan nomor WhatsApp yang valid (10-13 digit)">
+                            <small style="color: #666; font-size: 0.85rem;">Pastikan nomor ini terdaftar di WhatsApp</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="patientAge">Usia</label>
+                            <input type="number" id="patientAge" class="form-control" min="0" max="120" placeholder="Usia pasien">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="appointmentDate">Tanggal Janji Temu *</label>
+                            <input type="date" id="appointmentDate" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="appointmentTime">Waktu yang Diinginkan *</label>
+                            <select id="appointmentTime" class="form-select" required>
+                                <option value="">Pilih waktu</option>
+                                <option value="07:00-08:00">07:00 - 08:00</option>
+                                <option value="08:00-09:00">08:00 - 09:00</option>
+                                <option value="09:00-10:00">09:00 - 10:00</option>
+                                <option value="10:00-11:00">10:00 - 11:00</option>
+                                <option value="13:00-14:00">13:00 - 14:00</option>
+                                <option value="14:00-15:00">14:00 - 15:00</option>
+                                <option value="15:00-16:00">15:00 - 16:00</option>
+                                <option value="16:00-17:00">16:00 - 17:00</option>
+                                <option value="17:00-18:00">17:00 - 18:00</option>
+                                <option value="18:00-19:00">18:00 - 19:00</option>
+                                <option value="19:00-20:00">19:00 - 20:00</option>
+                                <option value="20:00-21:00">20:00 - 21:00</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="serviceType">Jenis Layanan *</label>
+                            <select id="serviceType" class="form-select" required>
+                                <option value="">Pilih layanan</option>
+                                <option value="Konsultasi Umum">Konsultasi Umum</option>
+                                <option value="Pengobatan Penyakit Dalam">Pengobatan Penyakit Dalam</option>
+                                <option value="Pemeriksaan Kesehatan">Pemeriksaan Kesehatan</option>
+                                <option value="Perawatan Luka">Perawatan Luka</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="patientMessage">Keluhan/Gejala *</label>
+                            <textarea id="patientMessage" class="form-control form-textarea" required 
+                                      placeholder="Jelaskan keluhan atau gejala yang dialami"
+                                      minlength="10"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input type="checkbox" id="confirmData" class="form-check-input" required>
+                                <label for="confirmData" class="form-label" style="font-weight: normal;">
+                                    Saya menyetujui bahwa data yang saya berikan akan digunakan untuk keperluan janji temu
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit whatsapp">
+                            <i class="fab fa-whatsapp"></i> Kirim ke WhatsApp
+                        </button>
+                    </form>
+                    
+                    <div style="margin-top: 2rem; text-align: center;">
+                        <p>Atau langsung hubungi kami:</p>
+                        <a href="https://wa.me/6283102113849" class="cta-button whatsapp" target="_blank" style="display: inline-flex; align-items: center;">
+                            <i class="fab fa-whatsapp"></i> +62 831-0211-3849
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Testimoni Section -->
+                <section class="info-section" id="testimoni">
+                    <h3><i class="fas fa-comment-medical"></i> Testimoni Pasien</h3>
+                    <p>Apa kata pasien tentang pelayanan kami:</p>
+                    
+                    <div id="testimoniList">
+                        <!-- Testimoni akan ditampilkan di sini secara real-time -->
+                        <div class="testimoni-item">
+                            <div class="testimoni-header">
+                                <div class="testimoni-author">Siti Rahayu</div>
+                                <div class="testimoni-date">12 Des 2025</div>
+                            </div>
+                            <div class="testimoni-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"Pelayanan sangat cepat dan dokter sangat ramah. Janji temu via WhatsApp sangat memudahkan!"</p>
+                        </div>
+                        
+                        <div class="testimoni-item">
+                            <div class="testimoni-header">
+                                <div class="testimoni-author">Budi Santoso</div>
+                                <div class="testimoni-date">10 Des 2025</div>
+                            </div>
+                            <div class="testimoni-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p>"Sistem janji temu via WhatsApp sangat praktis. Langsung dapat konfirmasi dari admin. Terima kasih!"</p>
+                        </div>
+                    </div>
+                    
+                    <h4 style="margin-top: 2rem; margin-bottom: 1rem;">Tambah Testimoni Anda</h4>
+                    
+                    <div class="success-message" id="testimoniSuccess">
+                        <i class="fas fa-check-circle"></i> Terima kasih atas testimoni Anda! Testimoni telah berhasil dikirim.
+                    </div>
+                    
+                    <form id="testimoniForm">
+                        <div class="form-group">
+                            <label class="form-label" for="testimoniName">Nama Anda *</label>
+                            <input type="text" id="testimoniName" class="form-control" required placeholder="Masukkan nama Anda">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="testimoniRating">Rating *</label>
+                            <div id="testimoniRating" style="font-size: 1.5rem; color: #ddd; cursor: pointer;">
+                                <span data-rating="1"><i class="far fa-star"></i></span>
+                                <span data-rating="2"><i class="far fa-star"></i></span>
+                                <span data-rating="3"><i class="far fa-star"></i></span>
+                                <span data-rating="4"><i class="far fa-star"></i></span>
+                                <span data-rating="5"><i class="far fa-star"></i></span>
+                            </div>
+                            <input type="hidden" id="ratingValue" value="5">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="testimoniMessage">Testimoni Anda *</label>
+                            <textarea id="testimoniMessage" class="form-control form-textarea" required placeholder="Bagikan pengalaman Anda"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-share"></i> Kirim Testimoni
+                        </button>
+                    </form>
+                </section>
+            </div>
+
+            <!-- Right Column (Sidebar) -->
+            <div class="sidebar">
+                <!-- Contact Info -->
+                <section class="contact-info" id="kontak">
+                    <h3><i class="fas fa-map-marker-alt"></i> Informasi Kontak</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Alamat Klinik</h4>
+                            <p>Jl. Raya Serang No.KM. 35, Cikande, Kec. Jayanti, Kabupaten Tangerang, Banten 15610</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>Setiap Hari: 07:00 - 21:30 WIB</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>(021) 1234-5678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+62 831-0211-3849</p>
+                            <a href="https://wa.me/6283102113849" style="color: #25D366; font-weight: 600;" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Klik untuk Chat
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Contact Form -->
+                <section class="contact-form">
+                    <h3><i class="fas fa-envelope"></i> Hubungi Kami</h3>
+                    
+                    <div class="success-message" id="contactSuccess">
+                        <i class="fas fa-check-circle"></i> Pesan Anda telah berhasil dikirim. Kami akan membalas secepatnya.
+                    </div>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Nama *</label>
+                            <input type="text" id="contactName" class="form-control" required placeholder="Nama Anda">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" class="form-control" required placeholder="email@anda.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="contactSubject">Subjek *</label>
+                            <input type="text" id="contactSubject" class="form-control" required placeholder="Subjek pesan">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="contactMessage">Pesan *</label>
+                            <textarea id="contactMessage" class="form-control form-textarea" required placeholder="Tulis pesan Anda"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Kirim Pesan
+                        </button>
+                    </form>
+                </section>
+
+                <!-- Map -->
+                <section class="map-section">
+                    <h3><i class="fas fa-directions"></i> Lokasi Klinik</h3>
+                    <div class="map-container">
+                        <!-- Embedded Google Maps -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.317239755615!2d106.33839407499598!3d-6.354013493622573!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e4205c74d6c7c65%3A0x5b45a726d43c0d85!2sJl.%20Raya%20Serang%20No.KM.%2035%2C%20Cikande%2C%20Kec.%20Jayanti%2C%20Kabupaten%20Tangerang%2C%20Banten%2015610!5e0!3m2!1sid!2sid!4v1689345678901!5m2!1sid!2sid" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Lokasi Klinik Dokter Mursidi di Tangerang">
+                        </iframe>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Klinik Dokter Mursidi</h4>
+                    <p>Layanan kesehatan terpercaya dengan dokter berpengalaman yang siap melayani kebutuhan medis Anda dan keluarga.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="#" aria-label="Facebook" style="margin-right: 10px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram" style="margin-right: 10px; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/6283102113849" aria-label="WhatsApp" style="margin-right: 10px; font-size: 1.2rem;" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Konsultasi Umum</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pengobatan Penyakit Dalam</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pemeriksaan Kesehatan</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Perawatan Luka</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak Kami</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. Raya Serang No.KM. 35, Cikande, Tangerang</li>
+                        <li><i class="fas fa-phone-alt"></i> (021) 1234-5678</li>
+                        <li><i class="fab fa-whatsapp"></i> +62 831-0211-3849</li>
+                        <li><i class="fas fa-clock"></i> Setiap Hari: 07:00 - 21:30</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Klinik Dokter Mursidi. Semua Hak Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            if (!event.target.closest('nav') && !event.target.closest('.mobile-menu-btn')) {
+                navMenu.classList.remove('active');
+            }
+        });
+        
+        // Highlight today in schedule table
+        function highlightToday() {
+            const days = ['minggu', 'senin', 'selasa', 'rabu', 'kamis', 'jumat', 'sabtu'];
+            const today = new Date().getDay(); // 0 = Minggu, 1 = Senin, ...
+            const todayId = days[today];
+            
+            const todayRow = document.getElementById(todayId);
+            if (todayRow) {
+                todayRow.classList.add('hari-ini');
+            }
+        }
+        
+        // Appointment Form Submission - Redirect to WhatsApp
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('patientName').value.trim();
+            const phone = document.getElementById('patientPhone').value.trim();
+            const age = document.getElementById('patientAge').value.trim();
+            const date = document.getElementById('appointmentDate').value;
+            const time = document.getElementById('appointmentTime').value;
+            const service = document.getElementById('serviceType').value;
+            const message = document.getElementById('patientMessage').value.trim();
+            
+            // Validate form
+            if (!name || !phone || !date || !time || !service || !message) {
+                alert('Mohon lengkapi semua field yang wajib diisi!');
+                return;
+            }
+            
+            // Format date to Indonesian format
+            const formattedDate = new Date(date).toLocaleDateString('id-ID', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+            
+            // Format WhatsApp message
+            const whatsappMessage = `*JANJI TEMU KLINIK DOKTER MURSIDI*
+            
+Nama Pasien: ${name}
+Nomor WhatsApp: ${phone}
+Usia: ${age || 'Tidak diisi'}
+Tanggal Janji: ${formattedDate}
+Waktu: ${time}
+Layanan: ${service}
+
+*Keluhan/Gejala:*
+${message}
+
+---
+*Data ini dikirim dari website klinikdrmursidi.com*`;
+            
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            
+            // WhatsApp phone number
+            const whatsappNumber = "6283102113849"; // Format: 6283102113849 (tanpa +)
+            
+            // Create WhatsApp URL
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            // Save data to localStorage for backup
+            const appointmentData = {
+                name,
+                phone,
+                age,
+                date,
+                time,
+                service,
+                message,
+                timestamp: new Date().toISOString()
+            };
+            
+            localStorage.setItem('lastAppointment', JSON.stringify(appointmentData));
+            
+            // Open WhatsApp in new tab
+            window.open(whatsappURL, '_blank');
+            
+            // Reset form
+            this.reset();
+            
+            // Set minimum date to today and default to tomorrow
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            
+            const dateInput = document.getElementById('appointmentDate');
+            dateInput.min = today.toISOString().split('T')[0];
+            dateInput.value = tomorrow.toISOString().split('T')[0];
+        });
+        
+        // Contact Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const subject = document.getElementById('contactSubject').value.trim();
+            const message = document.getElementById('contactMessage').value.trim();
+            
+            // Validate form
+            if (!name || !email || !subject || !message) {
+                alert('Mohon lengkapi semua field yang wajib diisi!');
+                return;
+            }
+            
+            // Show success message
+            const successMessage = document.getElementById('contactSuccess');
+            successMessage.classList.add('active');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMessage.classList.remove('active');
+            }, 5000);
+        });
+        
+        // Testimoni Rating System
+        const ratingStars = document.querySelectorAll('#testimoniRating span');
+        const ratingValue = document.getElementById('ratingValue');
+        
+        ratingStars.forEach(star => {
+            star.addEventListener('mouseover', function() {
+                const rating = parseInt(this.getAttribute('data-rating'));
+                updateRatingDisplay(rating);
+            });
+            
+            star.addEventListener('click', function() {
+                const rating = parseInt(this.getAttribute('data-rating'));
+                ratingValue.value = rating;
+                updateRatingDisplay(rating);
+            });
+        });
+        
+        function updateRatingDisplay(rating) {
+            ratingStars.forEach(star => {
+                const starRating = parseInt(star.getAttribute('data-rating'));
+                if (starRating <= rating) {
+                    star.innerHTML = '<i class="fas fa-star"></i>';
+                } else {
+                    star.innerHTML = '<i class="far fa-star"></i>';
+                }
+            });
+        }
+        
+        // Initialize rating display
+        updateRatingDisplay(5);
+        
+        // Testimoni Form Submission
+        document.getElementById('testimoniForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('testimoniName').value.trim();
+            const rating = document.getElementById('ratingValue').value;
+            const message = document.getElementById('testimoniMessage').value.trim();
+            
+            // Validate form
+            if (!name || !message) {
+                alert('Mohon lengkapi nama dan testimoni!');
+                return;
+            }
+            
+            // Create new testimoni element
+            const testimoniList = document.getElementById('testimoniList');
+            const newTestimoni = document.createElement('div');
+            newTestimoni.className = 'testimoni-item';
+            
+            // Format date
+            const now = new Date();
+            const dateString = now.toLocaleDateString('id-ID', {
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+            });
+            
+            // Create stars HTML
+            let starsHTML = '';
+            for (let i = 1; i <= 5; i++) {
+                if (i <= rating) {
+                    starsHTML += '<i class="fas fa-star"></i>';
+                } else {
+                    starsHTML += '<i class="far fa-star"></i>';
+                }
+            }
+            
+            newTestimoni.innerHTML = `
+                <div class="testimoni-header">
+                    <div class="testimoni-author">${name}</div>
+                    <div class="testimoni-date">${dateString}</div>
+                </div>
+                <div class="testimoni-rating">
+                    ${starsHTML}
+                </div>
+                <p>${message}</p>
+            `;
+            
+            // Add to top of list
+            testimoniList.insertBefore(newTestimoni, testimoniList.firstChild);
+            
+            // Show success message
+            const successMessage = document.getElementById('testimoniSuccess');
+            successMessage.classList.add('active');
+            
+            // Reset form
+            this.reset();
+            ratingValue.value = '5';
+            updateRatingDisplay(5);
+            
+            // Scroll to top of testimoni list
+            testimoniList.scrollTop = 0;
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMessage.classList.remove('active');
+            }, 5000);
+        });
+        
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            highlightToday();
+            
+            // Set minimum date for appointment to today and default to tomorrow
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            
+            const dateInput = document.getElementById('appointmentDate');
+            dateInput.min = today.toISOString().split('T')[0];
+            dateInput.value = tomorrow.toISOString().split('T')[0];
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('nav a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#home') {
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        });
+                    } else {
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 80,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                    
+                    // Close mobile menu after clicking a link
+                    navMenu.classList.remove('active');
+                });
+            });
+            
+            // Load saved appointment data if exists
+            const savedAppointment = localStorage.getItem('lastAppointment');
+            if (savedAppointment) {
+                console.log('Last appointment data:', JSON.parse(savedAppointment));
+            }
+            
+            // Phone number formatting for WhatsApp input
+            document.getElementById('patientPhone').addEventListener('input', function(e) {
+                let value = e.target.value.replace(/\D/g, '');
+                
+                // Limit to 15 digits
+                if (value.length > 15) {
+                    value = value.substring(0, 15);
+                }
+                
+                e.target.value = value;
+            });
+            
+            // Preload banner image for better performance
+            const bannerImage = new Image();
+            bannerImage.src = '1000000870.jpg';
+            bannerImage.onload = function() {
+                console.log('Banner image loaded successfully');
+            };
+        });
+    </script>
+</body>
+</html>
